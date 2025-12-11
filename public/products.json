@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "name": "Brownie Clásico",
+    "description": "El mejor brownie suave y crujiente.",
+    "price": 3000,
+    "stock": 20,
+    "category": "Brownie",
+    "image": "/assets/images/Brownie.png"
+  },
+  {
+    "id": 2,
+    "name": "Cheesecake de Frutos Rojos",
+    "description": "Tarta de queso cremosa cubierta de frutos rojos.",
+    "price": 5500,
+    "stock": 15,
+    "category": "cheesecake",
+    "image": "/assets/images/cheescakeFrutosRojos.png"
+  },
+  {
+    "id": 3,
+    "name": "Budin de Coco",
+    "description": "Budin a base de ralladura de coco.",
+    "price": 4000,
+    "stock": 18,
+    "category": "budin",
+    "image": "/assets/images/coconutPudding.png"
+  }
+]
